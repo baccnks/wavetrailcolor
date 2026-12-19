@@ -3,10 +3,10 @@
   "gd": {
     "win": "2.2091"
   },
-  "id": "tunombre.wavetrailcolor",
+  "id": "baccnks.wavetrailcolor",
   "name": "Wave Trail Color",
   "version": "v1.0.0",
-  "developer": "TuNombre",
+  "developer": "baccnks",
   "description": "Elige el color del trail del wave. Puedes usar un color para el Jugador 1 y otro distinto para el Jugador 2.",
   "settings": {
     "enabled": {
