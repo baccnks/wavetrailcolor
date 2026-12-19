@@ -1,0 +1,34 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "tunombre.wavetrailcolor",
+  "name": "Wave Trail Color",
+  "version": "v1.0.0",
+  "developer": "TuNombre",
+  "description": "Elige el color del trail del wave. Puedes usar un color para el Jugador 1 y otro distinto para el Jugador 2.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Activar mod",
+      "default": true
+    },
+    "p1-color": {
+      "type": "rgb",
+      "name": "Color del wave: Jugador 1",
+      "default": [0, 255, 255]
+    },
+    "separate-p2": {
+      "type": "bool",
+      "name": "Color distinto para el Jugador 2",
+      "description": "Si está desactivado, el Jugador 2 usa el mismo color que el Jugador 1.",
+      "default": false
+    },
+    "p2-color": {
+      "type": "rgb",
+      "name": "Color del wave: Jugador 2",
+      "default": [255, 0, 128]
+    }
+  }
+}
